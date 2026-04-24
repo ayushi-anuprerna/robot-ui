@@ -1,0 +1,9 @@
+useragent : *
+Disallow : /blog
+Disallow : /story
+Disallow : /event
+Allow : /blog
+Allow : /story
+Allow : /event
+
+Sitemap :  http://www.anu.com
